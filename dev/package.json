@@ -1,0 +1,19 @@
+{
+  "name": "zero-dev",
+  "version": "1.0.0",
+  "description": "",
+  "main": "transfer.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@solana/kit": "^2.3.0",
+    "@zerodev/solana-sponsorship-sdk": "^0.0.1",
+    "bs58": "^6.0.0",
+    "dotenv": "^17.4.2"
+  }
+}
